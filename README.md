@@ -68,6 +68,10 @@ Effective 1 April 2025 (post-reversion of temporary reliefs):
 
 Rate bands live in `config/sdlt.php`. Updating rates requires no code changes.
 
+## Process notes
+
+See [PROCESS.md](PROCESS.md) for a breakdown of how long this took, how AI tooling was used, how the maths was verified, and the judgement calls made along the way.
+
 ## Architecture notes
 
 - `app/Services/StampDutyCalculatorService.php` — pure calculation service; same inputs always produce same outputs, no side effects
