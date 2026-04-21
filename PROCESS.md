@@ -2,15 +2,15 @@
 
 ## How long this actually took
 
-Just under 3 hours from reading the brief to passing tests and a working browser build. Roughly:
+Just under 2 hours from reading the brief to passing tests and a working browser build. Roughly:
 
-- Reading the brief and planning the approach: 30 min
-- Laravel setup and scaffolding: 20 min
-- Config structure, service, and controller: 50 min
-- React UI: 35 min
-- Tests: 35 min
-- Verification against HMRC: 20 min
-- README and this file: 20 min
+- Reading the brief and planning the approach: 15 min
+- Laravel setup and scaffolding: 15 min
+- Config structure, service, and controller: 30 min
+- React UI: 20 min
+- Tests: 20 min
+- Verification against HMRC: 10 min
+- README and this file: 10 min
 
 ## How I used AI tooling
 
